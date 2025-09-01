@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_94dc6308453e1f02f82ac3d968353ebe {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_94dc6308453e1f02f82ac3d968353ebe" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_94dc6308453e1f02f82ac3d968353ebe = L.map(
+                "map_94dc6308453e1f02f82ac3d968353ebe",
+                {
+                    center: [11.7447, 79.768],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+
+            
+
+        
+    
+            var tile_layer_47c8c40ca882b0ca36e15b677446e7c7 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_47c8c40ca882b0ca36e15b677446e7c7.addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var marker_5b696bc94a39d54321279cdb8217e1d7 = L.marker(
+                [11.746095833333333, 79.7668203125],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_5803a32b48909f4eb6f7685c7ca7b853 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_69852260984892f76a97c3b75887cc63 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8762fe8813e955f52792169610840bf2 = $(`<div id="html_8762fe8813e955f52792169610840bf2" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 62 bpm<br><b>Temp:</b> 36.3 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_69852260984892f76a97c3b75887cc63.setContent(html_8762fe8813e955f52792169610840bf2);
+            
+        
+
+        marker_5b696bc94a39d54321279cdb8217e1d7.bindPopup(popup_69852260984892f76a97c3b75887cc63)
+        ;
+
+        
+    
+    
+                marker_5b696bc94a39d54321279cdb8217e1d7.setIcon(icon_5803a32b48909f4eb6f7685c7ca7b853);
+            
+    
+            var marker_881e1265e4a76c6d4062645103881adf = L.marker(
+                [11.74523125, 79.7698359375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_c2584c9843176d7c39fcd5866fce6ba1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_18613eae3015a50e31799a211628f1a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b40eb4fc33c6deb78590155402f866a4 = $(`<div id="html_b40eb4fc33c6deb78590155402f866a4" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 75 bpm<br><b>Temp:</b> 37.5 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_18613eae3015a50e31799a211628f1a1.setContent(html_b40eb4fc33c6deb78590155402f866a4);
+            
+        
+
+        marker_881e1265e4a76c6d4062645103881adf.bindPopup(popup_18613eae3015a50e31799a211628f1a1)
+        ;
+
+        
+    
+    
+                marker_881e1265e4a76c6d4062645103881adf.setIcon(icon_c2584c9843176d7c39fcd5866fce6ba1);
+            
+    
+            var marker_7542340ecedb0e9df76466e29f935ec2 = L.marker(
+                [11.746064583333332, 79.76684375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_c7e1ba87f2a1df21295590c8e348ecce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_68511f8d47cb45e0251814883f632258 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_43aced6094a6c7e084fe6cbc8dc6d91a = $(`<div id="html_43aced6094a6c7e084fe6cbc8dc6d91a" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 62 bpm<br><b>Temp:</b> 36.7 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_68511f8d47cb45e0251814883f632258.setContent(html_43aced6094a6c7e084fe6cbc8dc6d91a);
+            
+        
+
+        marker_7542340ecedb0e9df76466e29f935ec2.bindPopup(popup_68511f8d47cb45e0251814883f632258)
+        ;
+
+        
+    
+    
+                marker_7542340ecedb0e9df76466e29f935ec2.setIcon(icon_c7e1ba87f2a1df21295590c8e348ecce);
+            
+    
+            var marker_3b08814a3faf2d3201097de667da7705 = L.marker(
+                [11.746054166666667, 79.7668359375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_30929dc33f3a2e404687742189fcc34d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b830693ab01222b8bda5ba1fef4cf6c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89a7ffb599348d7187512e65b5af52cf = $(`<div id="html_89a7ffb599348d7187512e65b5af52cf" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Observe<br><b>Pulse:</b> 59 bpm<br><b>Temp:</b> 36.5 °C<br><b>Action:</b> Life Buoy + Guide to Safe Zone</div>`)[0];
+                popup_b830693ab01222b8bda5ba1fef4cf6c1.setContent(html_89a7ffb599348d7187512e65b5af52cf);
+            
+        
+
+        marker_3b08814a3faf2d3201097de667da7705.bindPopup(popup_b830693ab01222b8bda5ba1fef4cf6c1)
+        ;
+
+        
+    
+    
+                marker_3b08814a3faf2d3201097de667da7705.setIcon(icon_30929dc33f3a2e404687742189fcc34d);
+            
+    
+            var marker_690135631f130a9478f35bd8429dce82 = L.marker(
+                [11.745210416666666, 79.769859375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_c3544e1d218dce840a538c40aeb74d8a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_19d97b061ad4c13aa5b45519d78aaee0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_be40a35e83873c900a13902e0fb4b3c5 = $(`<div id="html_be40a35e83873c900a13902e0fb4b3c5" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 64 bpm<br><b>Temp:</b> 36.9 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_19d97b061ad4c13aa5b45519d78aaee0.setContent(html_be40a35e83873c900a13902e0fb4b3c5);
+            
+        
+
+        marker_690135631f130a9478f35bd8429dce82.bindPopup(popup_19d97b061ad4c13aa5b45519d78aaee0)
+        ;
+
+        
+    
+    
+                marker_690135631f130a9478f35bd8429dce82.setIcon(icon_c3544e1d218dce840a538c40aeb74d8a);
+            
+    
+            var marker_62aaf27a70f0d028fc8c7662a6c42469 = L.marker(
+                [11.745679166666667, 79.7672109375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_0e5dfbae12e3e8b0f466dabb0adfce34 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0669d3bdcc0c74c0eb3b4937f98ecb93 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6e4a0f14e2e69d2be7476611de1b1653 = $(`<div id="html_6e4a0f14e2e69d2be7476611de1b1653" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 75 bpm<br><b>Temp:</b> 37.2 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_0669d3bdcc0c74c0eb3b4937f98ecb93.setContent(html_6e4a0f14e2e69d2be7476611de1b1653);
+            
+        
+
+        marker_62aaf27a70f0d028fc8c7662a6c42469.bindPopup(popup_0669d3bdcc0c74c0eb3b4937f98ecb93)
+        ;
+
+        
+    
+    
+                marker_62aaf27a70f0d028fc8c7662a6c42469.setIcon(icon_0e5dfbae12e3e8b0f466dabb0adfce34);
+            
+    
+            var marker_26c86d13758bf23b29759a4669b89fef = L.marker(
+                [11.74495, 79.770109375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_70bcd6631fe22d4a7142c4c7a9525853 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_baec79d442af7e943bb74be449055ea8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b7dfb82da4ca3df195fcc63cef2b465d = $(`<div id="html_b7dfb82da4ca3df195fcc63cef2b465d" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 61 bpm<br><b>Temp:</b> 36.9 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_baec79d442af7e943bb74be449055ea8.setContent(html_b7dfb82da4ca3df195fcc63cef2b465d);
+            
+        
+
+        marker_26c86d13758bf23b29759a4669b89fef.bindPopup(popup_baec79d442af7e943bb74be449055ea8)
+        ;
+
+        
+    
+    
+                marker_26c86d13758bf23b29759a4669b89fef.setIcon(icon_70bcd6631fe22d4a7142c4c7a9525853);
+            
+    
+            var marker_f7f1c88218524edcecfd470c927a008a = L.marker(
+                [11.745679166666667, 79.7672109375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_6d315b66e14413fb799dd03ff613f22e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bb1d3cfd2905d0b92ec461c43c7d31b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2a122c6594716de6901c1acd6c5956d3 = $(`<div id="html_2a122c6594716de6901c1acd6c5956d3" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 84 bpm<br><b>Temp:</b> 38.0 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_bb1d3cfd2905d0b92ec461c43c7d31b6.setContent(html_2a122c6594716de6901c1acd6c5956d3);
+            
+        
+
+        marker_f7f1c88218524edcecfd470c927a008a.bindPopup(popup_bb1d3cfd2905d0b92ec461c43c7d31b6)
+        ;
+
+        
+    
+    
+                marker_f7f1c88218524edcecfd470c927a008a.setIcon(icon_6d315b66e14413fb799dd03ff613f22e);
+            
+    
+            var marker_1e91c07c430cfad9d000f659ae595c13 = L.marker(
+                [11.744960416666666, 79.770109375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_3e6671acbe4082dc9cca02852f50e124 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_33ba4d136b218a3b20ce5df7642b5a62 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5f631cab9e4aa146ba40bb5d08f893b7 = $(`<div id="html_5f631cab9e4aa146ba40bb5d08f893b7" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 99 bpm<br><b>Temp:</b> 37.4 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_33ba4d136b218a3b20ce5df7642b5a62.setContent(html_5f631cab9e4aa146ba40bb5d08f893b7);
+            
+        
+
+        marker_1e91c07c430cfad9d000f659ae595c13.bindPopup(popup_33ba4d136b218a3b20ce5df7642b5a62)
+        ;
+
+        
+    
+    
+                marker_1e91c07c430cfad9d000f659ae595c13.setIcon(icon_3e6671acbe4082dc9cca02852f50e124);
+            
+    
+            var marker_27f51ccb3b4ab9526ba82ceb238a8b73 = L.marker(
+                [11.74566875, 79.76721875],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_d4e220c9a61ec5ff352457f6ed2e6e1f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3bd5fa93d6ea67dbbe640c4a58d59de1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_737a75149bbc84472e0044b9a335113c = $(`<div id="html_737a75149bbc84472e0044b9a335113c" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 86 bpm<br><b>Temp:</b> 36.0 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_3bd5fa93d6ea67dbbe640c4a58d59de1.setContent(html_737a75149bbc84472e0044b9a335113c);
+            
+        
+
+        marker_27f51ccb3b4ab9526ba82ceb238a8b73.bindPopup(popup_3bd5fa93d6ea67dbbe640c4a58d59de1)
+        ;
+
+        
+    
+    
+                marker_27f51ccb3b4ab9526ba82ceb238a8b73.setIcon(icon_d4e220c9a61ec5ff352457f6ed2e6e1f);
+            
+    
+            var marker_418f05ae00ea2ff21e17922b2eec6203 = L.marker(
+                [11.744939583333334, 79.7701015625],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_57f1bf10fca304f596eab0d8f5f76cdf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4f56c0cd5822c43b97905d640c620b9a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_642ad2677b518d0570592141ee9a3cdb = $(`<div id="html_642ad2677b518d0570592141ee9a3cdb" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 85 bpm<br><b>Temp:</b> 38.0 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_4f56c0cd5822c43b97905d640c620b9a.setContent(html_642ad2677b518d0570592141ee9a3cdb);
+            
+        
+
+        marker_418f05ae00ea2ff21e17922b2eec6203.bindPopup(popup_4f56c0cd5822c43b97905d640c620b9a)
+        ;
+
+        
+    
+    
+                marker_418f05ae00ea2ff21e17922b2eec6203.setIcon(icon_57f1bf10fca304f596eab0d8f5f76cdf);
+            
+    
+            var marker_db71833775d00d629888bc9117d76ffb = L.marker(
+                [11.74566875, 79.7672265625],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_ac3d8e4c6beaa49c34c78b6188254078 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d9ac78462e037958a03bdd0147cb05e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_16d823ab76841b5262a6b0b99257f70c = $(`<div id="html_16d823ab76841b5262a6b0b99257f70c" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 84 bpm<br><b>Temp:</b> 37.8 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_d9ac78462e037958a03bdd0147cb05e2.setContent(html_16d823ab76841b5262a6b0b99257f70c);
+            
+        
+
+        marker_db71833775d00d629888bc9117d76ffb.bindPopup(popup_d9ac78462e037958a03bdd0147cb05e2)
+        ;
+
+        
+    
+    
+                marker_db71833775d00d629888bc9117d76ffb.setIcon(icon_ac3d8e4c6beaa49c34c78b6188254078);
+            
+    
+            var marker_bc21eeca8d098f925d60bcd9b243fa2d = L.marker(
+                [11.744939583333334, 79.770109375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_1e084ed3d6655eb7cd7b34436f7b7942 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb175c28bfbdd12ae06d8ae4da129dfd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_69faf3c0b626c6bdd26f27029fbafa57 = $(`<div id="html_69faf3c0b626c6bdd26f27029fbafa57" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 96 bpm<br><b>Temp:</b> 36.5 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_fb175c28bfbdd12ae06d8ae4da129dfd.setContent(html_69faf3c0b626c6bdd26f27029fbafa57);
+            
+        
+
+        marker_bc21eeca8d098f925d60bcd9b243fa2d.bindPopup(popup_fb175c28bfbdd12ae06d8ae4da129dfd)
+        ;
+
+        
+    
+    
+                marker_bc21eeca8d098f925d60bcd9b243fa2d.setIcon(icon_1e084ed3d6655eb7cd7b34436f7b7942);
+            
+    
+            var marker_678cf9c715f29434b92176aaef292015 = L.marker(
+                [11.745658333333333, 79.7672265625],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_c98714070c53976f096faa43e58ed38d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fa58223684eeb8877d8e1ef15c6c11d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c34118648f1ecf8286c99ac30c252693 = $(`<div id="html_c34118648f1ecf8286c99ac30c252693" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 79 bpm<br><b>Temp:</b> 36.0 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_fa58223684eeb8877d8e1ef15c6c11d4.setContent(html_c34118648f1ecf8286c99ac30c252693);
+            
+        
+
+        marker_678cf9c715f29434b92176aaef292015.bindPopup(popup_fa58223684eeb8877d8e1ef15c6c11d4)
+        ;
+
+        
+    
+    
+                marker_678cf9c715f29434b92176aaef292015.setIcon(icon_c98714070c53976f096faa43e58ed38d);
+            
+    
+            var marker_614342d352073bed284f87fb6f735d8a = L.marker(
+                [11.744939583333334, 79.770109375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_62655b7b76d95790b22cac9ff80d0e3e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9cc11290b106b09d24295e46e6aebf53 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1bb4f3e7241adbb5e42e0f814833e23d = $(`<div id="html_1bb4f3e7241adbb5e42e0f814833e23d" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 61 bpm<br><b>Temp:</b> 35.8 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_9cc11290b106b09d24295e46e6aebf53.setContent(html_1bb4f3e7241adbb5e42e0f814833e23d);
+            
+        
+
+        marker_614342d352073bed284f87fb6f735d8a.bindPopup(popup_9cc11290b106b09d24295e46e6aebf53)
+        ;
+
+        
+    
+    
+                marker_614342d352073bed284f87fb6f735d8a.setIcon(icon_62655b7b76d95790b22cac9ff80d0e3e);
+            
+    
+            var marker_737927644f92876afa164340fd7f57da = L.marker(
+                [11.745658333333333, 79.767234375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_07d054072cbb580d6267ddffdaebb3e0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d0915cf07836d35e3720680d13c432a5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3af33e77c0ee5d775c82c7d3e9fc2cac = $(`<div id="html_3af33e77c0ee5d775c82c7d3e9fc2cac" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 81 bpm<br><b>Temp:</b> 37.4 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_d0915cf07836d35e3720680d13c432a5.setContent(html_3af33e77c0ee5d775c82c7d3e9fc2cac);
+            
+        
+
+        marker_737927644f92876afa164340fd7f57da.bindPopup(popup_d0915cf07836d35e3720680d13c432a5)
+        ;
+
+        
+    
+    
+                marker_737927644f92876afa164340fd7f57da.setIcon(icon_07d054072cbb580d6267ddffdaebb3e0);
+            
+    
+            var marker_998e3db25c205c4edb547ef9e85e360c = L.marker(
+                [11.744939583333334, 79.770109375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_6f6535118ff7ef26919b18fe45c9786d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e3a49a9c775741a46c45a46e96c0e4d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_807b5d30c659c0566c49bb31a71ff97f = $(`<div id="html_807b5d30c659c0566c49bb31a71ff97f" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 95 bpm<br><b>Temp:</b> 37.3 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_e3a49a9c775741a46c45a46e96c0e4d2.setContent(html_807b5d30c659c0566c49bb31a71ff97f);
+            
+        
+
+        marker_998e3db25c205c4edb547ef9e85e360c.bindPopup(popup_e3a49a9c775741a46c45a46e96c0e4d2)
+        ;
+
+        
+    
+    
+                marker_998e3db25c205c4edb547ef9e85e360c.setIcon(icon_6f6535118ff7ef26919b18fe45c9786d);
+            
+    
+            var marker_8b99c3b60dea52805f6532292b08ec68 = L.marker(
+                [11.745658333333333, 79.767234375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_baac852146dfc15f761e5bae238ef81d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7784d69e658520e0c6b4c1237ecdce8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fab6894b9cd638a71811367f282b15cc = $(`<div id="html_fab6894b9cd638a71811367f282b15cc" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Observe<br><b>Pulse:</b> 89 bpm<br><b>Temp:</b> 38.4 °C<br><b>Action:</b> Life Buoy + Guide to Safe Zone</div>`)[0];
+                popup_7784d69e658520e0c6b4c1237ecdce8e.setContent(html_fab6894b9cd638a71811367f282b15cc);
+            
+        
+
+        marker_8b99c3b60dea52805f6532292b08ec68.bindPopup(popup_7784d69e658520e0c6b4c1237ecdce8e)
+        ;
+
+        
+    
+    
+                marker_8b99c3b60dea52805f6532292b08ec68.setIcon(icon_baac852146dfc15f761e5bae238ef81d);
+            
+    
+            var marker_15b6840303d082092629dc0cdc4d6956 = L.marker(
+                [11.74491875, 79.7701171875],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_515900e4d47767112ac029dbc2d5a36a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3a743cee6e0e607211f7e280813ddd00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3eb730792e66470adee2a6c182c01607 = $(`<div id="html_3eb730792e66470adee2a6c182c01607" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 79 bpm<br><b>Temp:</b> 36.5 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_3a743cee6e0e607211f7e280813ddd00.setContent(html_3eb730792e66470adee2a6c182c01607);
+            
+        
+
+        marker_15b6840303d082092629dc0cdc4d6956.bindPopup(popup_3a743cee6e0e607211f7e280813ddd00)
+        ;
+
+        
+    
+    
+                marker_15b6840303d082092629dc0cdc4d6956.setIcon(icon_515900e4d47767112ac029dbc2d5a36a);
+            
+    
+            var marker_4986977466c181663c6abb8c645c1014 = L.marker(
+                [11.74566875, 79.7672890625],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_90c8360fc6dc61e290fdba819e6c025e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c0a7b12597168efb1637d02bf72c71fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c69ca5656999d8a52ccd315a3478b7b = $(`<div id="html_5c69ca5656999d8a52ccd315a3478b7b" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 77 bpm<br><b>Temp:</b> 36.8 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_c0a7b12597168efb1637d02bf72c71fb.setContent(html_5c69ca5656999d8a52ccd315a3478b7b);
+            
+        
+
+        marker_4986977466c181663c6abb8c645c1014.bindPopup(popup_c0a7b12597168efb1637d02bf72c71fb)
+        ;
+
+        
+    
+    
+                marker_4986977466c181663c6abb8c645c1014.setIcon(icon_90c8360fc6dc61e290fdba819e6c025e);
+            
+    
+            var marker_4a3d9ea39867f9abde9fa39c0b6e2857 = L.marker(
+                [11.74491875, 79.7701171875],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_b463eef1cc0ab9c0f399447e29e990f4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c4b3e80f97db828cbb3afa70611d0a02 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9c5bdc6c51583ac9dcf2f3eb640f0f3 = $(`<div id="html_d9c5bdc6c51583ac9dcf2f3eb640f0f3" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 77 bpm<br><b>Temp:</b> 37.5 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_c4b3e80f97db828cbb3afa70611d0a02.setContent(html_d9c5bdc6c51583ac9dcf2f3eb640f0f3);
+            
+        
+
+        marker_4a3d9ea39867f9abde9fa39c0b6e2857.bindPopup(popup_c4b3e80f97db828cbb3afa70611d0a02)
+        ;
+
+        
+    
+    
+                marker_4a3d9ea39867f9abde9fa39c0b6e2857.setIcon(icon_b463eef1cc0ab9c0f399447e29e990f4);
+            
+    
+            var marker_59abed624ad180336c85d6cc84a28fa1 = L.marker(
+                [11.745679166666667, 79.7672890625],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_f89623a6d4f4d69e4c599e8aee138eb7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3c9a5d8288c9276e8de9dd7ff0ced9c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb4d362a7cc0c2c261577673524f8d86 = $(`<div id="html_fb4d362a7cc0c2c261577673524f8d86" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 68 bpm<br><b>Temp:</b> 37.0 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_3c9a5d8288c9276e8de9dd7ff0ced9c3.setContent(html_fb4d362a7cc0c2c261577673524f8d86);
+            
+        
+
+        marker_59abed624ad180336c85d6cc84a28fa1.bindPopup(popup_3c9a5d8288c9276e8de9dd7ff0ced9c3)
+        ;
+
+        
+    
+    
+                marker_59abed624ad180336c85d6cc84a28fa1.setIcon(icon_f89623a6d4f4d69e4c599e8aee138eb7);
+            
+    
+            var marker_e77df4bcc509e01e8d0519dcb3f652df = L.marker(
+                [11.744929166666667, 79.77012500000001],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_33f87894f7b233e1fb36f7ed3495bae4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0f4f2af569996fc6eee560e9e70d944b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c8677356ef17962ee18291349ea6004 = $(`<div id="html_6c8677356ef17962ee18291349ea6004" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Observe<br><b>Pulse:</b> 59 bpm<br><b>Temp:</b> 37.7 °C<br><b>Action:</b> Life Buoy + Guide to Safe Zone</div>`)[0];
+                popup_0f4f2af569996fc6eee560e9e70d944b.setContent(html_6c8677356ef17962ee18291349ea6004);
+            
+        
+
+        marker_e77df4bcc509e01e8d0519dcb3f652df.bindPopup(popup_0f4f2af569996fc6eee560e9e70d944b)
+        ;
+
+        
+    
+    
+                marker_e77df4bcc509e01e8d0519dcb3f652df.setIcon(icon_33f87894f7b233e1fb36f7ed3495bae4);
+            
+    
+            var marker_340a24796a263f63e6c3239730651840 = L.marker(
+                [11.744845833333333, 79.76996875],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_06c6b49de74e2921b0571e11c9e2c752 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_be7486028927e7ce7c237ad3e71a472a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fbc8642e7074bf02290890b0e7ccc3cd = $(`<div id="html_fbc8642e7074bf02290890b0e7ccc3cd" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 88 bpm<br><b>Temp:</b> 37.2 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_be7486028927e7ce7c237ad3e71a472a.setContent(html_fbc8642e7074bf02290890b0e7ccc3cd);
+            
+        
+
+        marker_340a24796a263f63e6c3239730651840.bindPopup(popup_be7486028927e7ce7c237ad3e71a472a)
+        ;
+
+        
+    
+    
+                marker_340a24796a263f63e6c3239730651840.setIcon(icon_06c6b49de74e2921b0571e11c9e2c752);
+            
+    
+            var marker_5e98dd65605d41442dee2964174a4ee5 = L.marker(
+                [11.745752083333333, 79.767078125],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_21c9c02f189e59c446f2a76dace2d4a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_267d3c02de68e92a9f211cf8a76e628b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0456654cbb71e4fb462bf52ade8f5eb5 = $(`<div id="html_0456654cbb71e4fb462bf52ade8f5eb5" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 95 bpm<br><b>Temp:</b> 36.1 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_267d3c02de68e92a9f211cf8a76e628b.setContent(html_0456654cbb71e4fb462bf52ade8f5eb5);
+            
+        
+
+        marker_5e98dd65605d41442dee2964174a4ee5.bindPopup(popup_267d3c02de68e92a9f211cf8a76e628b)
+        ;
+
+        
+    
+    
+                marker_5e98dd65605d41442dee2964174a4ee5.setIcon(icon_21c9c02f189e59c446f2a76dace2d4a9);
+            
+    
+            var marker_63eb7f825395446454596a8fa21e46ae = L.marker(
+                [11.74498125, 79.770046875],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_8da8e858930aebd4112162b3143b49a3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2bd5047dc15a8d20b93f66657c1112ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_29a5cfa3b2e91a1a8f9565500de97e2f = $(`<div id="html_29a5cfa3b2e91a1a8f9565500de97e2f" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 74 bpm<br><b>Temp:</b> 37.2 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_2bd5047dc15a8d20b93f66657c1112ac.setContent(html_29a5cfa3b2e91a1a8f9565500de97e2f);
+            
+        
+
+        marker_63eb7f825395446454596a8fa21e46ae.bindPopup(popup_2bd5047dc15a8d20b93f66657c1112ac)
+        ;
+
+        
+    
+    
+                marker_63eb7f825395446454596a8fa21e46ae.setIcon(icon_8da8e858930aebd4112162b3143b49a3);
+            
+    
+            var marker_351e729d6ec73ebbd4beabb6a6fa70b9 = L.marker(
+                [11.7457625, 79.767078125],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_1e73aaf0ab9334c61becda6ef556e12c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d6e52e88531b052e51e27a79f7760d61 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f03324638427f9115e2763c8b5ecbc8f = $(`<div id="html_f03324638427f9115e2763c8b5ecbc8f" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Stable<br><b>Pulse:</b> 87 bpm<br><b>Temp:</b> 36.2 °C<br><b>Action:</b> Guide via Voice + Mark on Map</div>`)[0];
+                popup_d6e52e88531b052e51e27a79f7760d61.setContent(html_f03324638427f9115e2763c8b5ecbc8f);
+            
+        
+
+        marker_351e729d6ec73ebbd4beabb6a6fa70b9.bindPopup(popup_d6e52e88531b052e51e27a79f7760d61)
+        ;
+
+        
+    
+    
+                marker_351e729d6ec73ebbd4beabb6a6fa70b9.setIcon(icon_1e73aaf0ab9334c61becda6ef556e12c);
+            
+    
+            var marker_10e682feecf4ec68be42f49014324ed2 = L.marker(
+                [11.744991666666667, 79.7700390625],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_932276e573ca3f90f0181e5a104a5bfc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_651eb998206680b53d8dbfaebd19e1cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9ceba745943d8d036a3947ebb711dca = $(`<div id="html_e9ceba745943d8d036a3947ebb711dca" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Observe<br><b>Pulse:</b> 82 bpm<br><b>Temp:</b> 38.3 °C<br><b>Action:</b> Life Buoy + Guide to Safe Zone</div>`)[0];
+                popup_651eb998206680b53d8dbfaebd19e1cd.setContent(html_e9ceba745943d8d036a3947ebb711dca);
+            
+        
+
+        marker_10e682feecf4ec68be42f49014324ed2.bindPopup(popup_651eb998206680b53d8dbfaebd19e1cd)
+        ;
+
+        
+    
+    
+                marker_10e682feecf4ec68be42f49014324ed2.setIcon(icon_932276e573ca3f90f0181e5a104a5bfc);
+            
+    
+            var marker_17f4b47cfc4abb786a047b939b9e50c9 = L.marker(
+                [11.745679166666667, 79.7670234375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_eae57dfca02b85006ebf30282c30e9eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e03ed8a1e32d14a095f4fe811b08dd7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c7c2250491ce061a380694178f77bc06 = $(`<div id="html_c7c2250491ce061a380694178f77bc06" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Observe<br><b>Pulse:</b> 88 bpm<br><b>Temp:</b> 38.2 °C<br><b>Action:</b> Life Buoy + Guide to Safe Zone</div>`)[0];
+                popup_e03ed8a1e32d14a095f4fe811b08dd7b.setContent(html_c7c2250491ce061a380694178f77bc06);
+            
+        
+
+        marker_17f4b47cfc4abb786a047b939b9e50c9.bindPopup(popup_e03ed8a1e32d14a095f4fe811b08dd7b)
+        ;
+
+        
+    
+    
+                marker_17f4b47cfc4abb786a047b939b9e50c9.setIcon(icon_eae57dfca02b85006ebf30282c30e9eb);
+            
+    
+            var marker_263b6199aa254d83ce80bfc7c8bb3bb4 = L.marker(
+                [11.744991666666667, 79.77009375],
+                {
+}
+            ).addTo(map_94dc6308453e1f02f82ac3d968353ebe);
+        
+    
+            var icon_5862a205f0670493f141636f85f6b3c3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c9ac3dc3efdeda1bf7f80c3278ee2c97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_caeddb44e4c0c769a1b3b3ba7a2b51be = $(`<div id="html_caeddb44e4c0c769a1b3b3ba7a2b51be" style="width: 100.0%; height: 100.0%;"><b>Status:</b> Observe<br><b>Pulse:</b> 100 bpm<br><b>Temp:</b> 38.3 °C<br><b>Action:</b> Life Buoy + Guide to Safe Zone</div>`)[0];
+                popup_c9ac3dc3efdeda1bf7f80c3278ee2c97.setContent(html_caeddb44e4c0c769a1b3b3ba7a2b51be);
+            
+        
+
+        marker_263b6199aa254d83ce80bfc7c8bb3bb4.bindPopup(popup_c9ac3dc3efdeda1bf7f80c3278ee2c97)
+        ;
+
+        
+    
+    
+                marker_263b6199aa254d83ce80bfc7c8bb3bb4.setIcon(icon_5862a205f0670493f141636f85f6b3c3);
+            
+</script>
+</html>
